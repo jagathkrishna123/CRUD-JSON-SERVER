@@ -1,0 +1,37 @@
+javascript
+
+>sychrounous
+>single threaded language
+>scripting language
+>use to craete interactive web application
+
+variables
+are used to store data like a container
+keywords to declare variables
+> var
+    function scoped keywords , value will be available only inside the function
+>let
+    block scoped, means virable is only visible within a block which is declared.
+>const
+    to decalre a conatnt variable, means variable cannet be re assigned to a new value, its also block scoped
+
+
+    what is scope?
+    scope refer to the visiblity of a variable and function with in a program
+
+    3 types......................
+    >Global scope -- outer most scope of a program, variable nd function in global scope are visible from any where
+    >function scope --- created when function is declared , variable and function declared in function scope are visible only within the function.
+    >Block scope --- function and varibale visible only inside the block of code 
+
+    Data types in javascript
+        1.Primitive Data type....>
+                >string
+                >Number
+                >Boolean
+                >Null
+                >undefined
+        2.Reference Data type
+                >Object
+                >Array
+                >Function
